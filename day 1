@@ -1,0 +1,31 @@
+#step 1
+#Artificial Intelligence is a technology that enables computers and machines to think, learn, understand, and perform tasks like humans.
+#An AI agent is a smart program that observes, thinks, decides, and takes action with little or no human help.
+#A Chatbot is a software program that communicates with users through text or voice and provides answers to their questions.
+An AI Agent is a smart software system that understands goals, makes decisions, and performs tasks automatically with little or no human help.
+#it means thinking, choosing, and taking action independently.
+#step 5
+#Feature 1: Attendance Management
+This feature provides attendance-related information to students.
+I implemented it using an elif condition.
+When the student types "attendance", the agent displays a message suggesting that students maintain at least 75% attendance and attend classes regularly.
+#Feature 2: Study Tips
+This feature provides useful study tips to students.
+I implemented it using another elif condition.
+When the student types "study", the agent displays tips such as creating a daily timetable, revising lessons and practising regularly.
+#step 6
+#1.B Work toward a goal by observing ,deciding and acting
+#2.A Tool
+#3.B Retain relevant previous information
+#4.C Python
+#5.A It can plan and take actions using tools
+#step 8
+#This program is created using Python.
+#It works as an AI Student Assistant.
+#It accepts questions from students.
+#It provides answers using if-elif conditions.
+#It helps students with attendance, study tips, exams and placements.
+#step 10
+#1.The most challenging part was adding new features and using the correct if-elif conditions to get the expected responses.
+#2.would add a timetable reminder feature because it helps students remember their class timings, assignments and exams.
+#3.An AI agent can solve the problem of time management by helping students plan their daily activities, track assignments and prepare for exams.
